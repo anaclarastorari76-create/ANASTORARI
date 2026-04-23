@@ -1,0 +1,113 @@
+/* ===== GERAL ===== */
+body {
+  margin: 0;
+  font-family: 'Lato';
+  background: #fae884;
+}
+
+/* ===== MENU ===== */
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffa0c5;
+  padding: 10px 30px;
+}
+
+.logo {
+  font-family: 'Dancing Script';
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: black;
+  position: relative;
+}
+
+/* EFEITO HOVER */
+.menu a:hover {
+  color: #c97a96;
+}
+
+/* ===== BANNER ===== */
+.banner img {
+  width: 100%;
+}
+
+/* TEXTO ABAIXO DO BANNER */
+.apresentacao {
+  text-align: center;
+  padding: 40px;
+}
+
+.apresentacao h1 {
+  font-family: 'Playfair Display';
+}
+
+/* BOTÃO */
+.botao {
+  background: pink;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+/* ===== SEÇÕES ===== */
+.secao {
+  padding: 50px;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Playfair Display';
+}
+
+/* ===== SOBRE ===== */
+.sobre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.sobre img {
+  width: 300px; /* AUMENTEI */
+  border-radius: 10px;
+}
+
+/* ===== CARDS ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: rgb(255, 166, 233);
+  padding: 20px;
+  border-radius: 10px;
+  width: 220px;
+}
+
+/* BORDAS ARREDONDADAS (HOBBIES) */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ===== ESPIRITUAL ===== */
+.img-espiritual {
+  width: 300px;
+  margin-top: 20px;
+  border-radius: 15px; /* ARREDONDADO */
+}
+
+.citacao {
+  font-style: italic;
+}
